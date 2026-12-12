@@ -33,6 +33,23 @@ This project analyzes agricultural crop yield data using descriptive, predictive
 ## Dashboard
 (https://app.powerbi.com/groups/me/reports/d180dd78-c54d-485f-bd79-a2027ae800f4/5df1e4b31636cf5092d6?experience=power-bi)
 
+## Repository Structure
+uas-2802545251-crop-yield/
+├── README.md
+├── report/
+│   └── Report_[NIM]_Sabrina_Eliana_Putri.pdf
+├── notebook/
+│   └── [NIM]_analysis.ipynb
+├── dashboard/
+│   ├── Crop Yield Analysis Dashboard.pbix
+│   └── screenshots/
+├── data/
+│   ├── raw/
+│   └── processed/
+├── pipeline/
+│   └── data_pipeline.png
+└── requirements.txt
+
 ## Tools and Technologies
 - Python
 - Google Colab
